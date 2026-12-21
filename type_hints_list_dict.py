@@ -37,7 +37,7 @@ display_agent_tools(tools)
 
 
 
-# # Return a Dictionary with the keys as strings and the values as strings
+# # Return a Dictionary with the keys and values as strings
 
 
 # def get_agent_config() -> dict[str, str]:
